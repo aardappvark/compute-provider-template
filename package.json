@@ -1,0 +1,30 @@
+{
+  "name": "@inferlane/compute-provider-template",
+  "version": "0.1.0",
+  "description": "Reference template for InferLane Exchange Compute providers (Phase 1.5). Fork, plug in your serve() in handler.ts, run the HTTP server.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "compute-provider": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli.ts serve",
+    "register": "tsx src/cli.ts register",
+    "deregister": "tsx src/cli.ts deregister",
+    "status": "tsx src/cli.ts status",
+    "smoke": "tsx src/cli.ts smoke",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
